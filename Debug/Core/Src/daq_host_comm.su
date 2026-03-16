@@ -1,0 +1,3 @@
+../Core/Src/daq_host_comm.c:4:6:Parse_Command	272	static
+../Core/Src/daq_host_comm.c:336:6:ledToggling	8	static
+../Core/Src/daq_host_comm.c:352:6:parseAndSetDac	24	static

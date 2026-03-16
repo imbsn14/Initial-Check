@@ -1,0 +1,8 @@
+../Core/Src/closeLoop.c:17:6:groupPartition	32	static
+../Core/Src/closeLoop.c:66:6:closeLoopAlgorithm	136	static
+../Core/Src/closeLoop.c:498:7:calculateDacCode	24	static
+../Core/Src/closeLoop.c:505:8:calculateDacToNewton	24	static
+../Core/Src/closeLoop.c:511:7:gramsToNewton	24	static
+../Core/Src/closeLoop.c:517:8:goalValue90	24	static
+../Core/Src/closeLoop.c:522:6:dataReceivingProcess	16	static
+../Core/Src/closeLoop.c:533:6:DacClShutDown	40	static

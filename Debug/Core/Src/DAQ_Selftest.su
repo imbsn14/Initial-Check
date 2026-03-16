@@ -1,0 +1,4 @@
+../Core/Src/DAQ_Selftest.c:25:5:selftest_dac_adc	24	static
+../Core/Src/DAQ_Selftest.c:147:5:selftest_rs485	80	static
+../Core/Src/DAQ_Selftest.c:210:5:differential_path	16	static
+../Core/Src/DAQ_Selftest.c:308:5:selftestPost	24	static

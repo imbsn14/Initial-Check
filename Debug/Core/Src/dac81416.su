@@ -1,0 +1,6 @@
+../Core/Src/dac81416.c:15:6:DAC81416_init	32	static
+../Core/Src/dac81416.c:83:10:DAC81416_read_register	40	static
+../Core/Src/dac81416.c:135:9:DAC81416_write_register	24	static
+../Core/Src/dac81416.c:162:10:DAC81416_read_devid	16	static
+../Core/Src/dac81416.c:178:10:DAC81416_get_status	16	static
+../Core/Src/dac81416.c:191:10:DAC81416_streaming_mode	16	static

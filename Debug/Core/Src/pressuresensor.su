@@ -1,0 +1,2 @@
+../Core/Src/pressuresensor.c:9:6:configure_PGA	8	static
+../Core/Src/pressuresensor.c:16:10:getPressureSensorReading	32	static

@@ -1,0 +1,5 @@
+../Core/Src/daqRs485.c:19:6:initUartRs485	1
+../Core/Src/daqRs485.c:47:6:UART7_Init	2
+../Core/Src/daqRs485.c:67:6:HAL_UART_RxCpltCallback	2
+../Core/Src/daqRs485.c:76:10:calculate_crc	4
+../Core/Src/daqRs485.c:103:10:read_daqRs485	1
